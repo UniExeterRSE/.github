@@ -23,6 +23,15 @@ We are also happy to offer free advice on your software and analysis challenges.
 
 For those interested in developing their skills, we underpin the *Coding for Reproducible Research (CfRR)* workshops. You can find more information about the initiative on the [CfRR homepage](https://coding-for-reproducible-research.github.io/CfRR_Courses/home_page.html).
 
+## Related RSA Team GitHub organisations
+
+The RSA Team also maintains the following GitHub organisations:
+- [Coding for Reproducible Research](https://github.com/coding-for-reproducible-research) — hosting materials and resources for the Coding for Reproducible Research training programme.
+- [Research Coding Community](https://github.com/Research-Coding-Community) — supporting community activity, coding clubs, and shared resources for research coding across the University.
+
+These organisations are also part of the wider RSA Team GitHub presence.
+
+
 <!--
 **Here are some ideas to get you started:**
 
